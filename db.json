@@ -1,0 +1,45 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Pâtes carbonara",
+      "imageUrl": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.ic5UaNVN7uxhBdT1ZvoJdAHaE1%3Fpid%3DApi&f=1&ipt=16c4503a936e36fd3ada2331cb8f2b54b06cdd674df3ddc67998d194707069c8&ipo=images",
+      "description": "Les vraies pâtes à la romaine",
+      "ingredients": [
+        "spaghetti",
+        "œufs",
+        "pecorino",
+        "guanciale",
+        "poivre"
+      ],
+      "steps": [
+        "Faire revenir le guanciale",
+        "Battre les œufs avec le fromage",
+        "Mélanger le tout hors du feu"
+      ],
+      "prepTime": 20,
+      "category": "plat"
+    },
+    {
+      "id": "2",
+      "title": "Salade de dinde",
+      "imageUrl": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.nITugpGheCehcbgZJNo9OAHaFk%3Fpid%3DApi&f=1&ipt=5eb8af623cf9370c55638e18204ab76c26f220a5fe02c3fc77041169c192c657&ipo=images",
+      "description": "Une salade fraiche et savoureuse",
+      "ingredients": [
+        "laitue",
+        "poulet",
+        "parmesan",
+        "croûtons",
+        "sauce César"
+      ],
+      "steps": [
+        "Griller le poulet",
+        "Laver la laitue",
+        "Mélanger tous les ingrédients"
+      ],
+      "prepTime": 15,
+      "category": "entrée"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
